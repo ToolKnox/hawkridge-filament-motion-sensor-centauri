@@ -104,6 +104,7 @@ The firmware cannot know how fast the filament should move, so it uses a timeout
 
 ## Bill of Material and build guide (PDF)
 
+- **Bill of Material (web page):** [open in the browser](https://toolknox.github.io/hawkridge-filament-motion-sensor-centauri/bill-of-material.html) - click straight through to each part.
 - [Bill of Material (PDF)](docs/Filament%20Motion%20Sensor%20for%20Elegoo%20Centauri%20Carbon%20-%20remix%20-%20Bill%20of%20Material.pdf) - every part to buy, with shop links.
 - [Build Guide (PDF)](docs/Filament%20Motion%20Sensor%20for%20Elegoo%20Centauri%20Carbon%20-%20remix%20-%20Build%20Guide.pdf)
 
